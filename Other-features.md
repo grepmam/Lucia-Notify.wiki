@@ -51,4 +51,4 @@ lucia --user lbelucci --lang es
 Language availables:
 
 * es (spanish)
-* en (english)
+* en (english - default)
