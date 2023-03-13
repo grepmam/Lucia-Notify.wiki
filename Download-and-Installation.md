@@ -1,7 +1,7 @@
 ## Download
 
 ```bash
-git clone -b v1.1.1 https://github.com/E-ducativa/Lucia-Notify.git
+git clone https://github.com/E-ducativa/Lucia-Notify.git
 cd Lucia-Notify/
 ```
 
