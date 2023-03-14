@@ -23,8 +23,9 @@ To install, just run:
 
 ### With Ansible
 
+You will have the advantage that everything will be automatic, you will only have to configure the **config_vars.yml** file to your liking and launch the following command:
+
 ```bash
-cd ansible/
 ansible-playbook main.yml --ask-become-pass --tags lucia --extra-vars @config_vars.yml
 ```
 
