@@ -15,17 +15,19 @@ To install, just run:
 ./install
 ```
 
-***Note***: This installer may contain errors.
+***Notes***: 
 
+* This installer may contain errors.
+* It will only install the application not the daemon
 
 ### With Ansible
 
 ```bash
 cd ansible/
-ansible-playbook main.yml --ask-become-pass --tags lucia
+ansible-playbook main.yml --ask-become-pass --tags lucia --extra-vars @config_vars.yml
 ```
 
-***Note***: If you want the installation plus the daemon configuration, then you just have to delete **--tags lucia** but first you have to configure the .env file.
+***Note***: If you want the installation plus the daemon configuration, then you just have to delete **--tags lucia**.
 
 ## Use Lucia as a command
 
