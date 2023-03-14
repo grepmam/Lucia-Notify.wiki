@@ -18,7 +18,8 @@ To install, just run:
 ***Notes***: 
 
 * This installer may contain errors.
-* It will only install the application not the daemon
+* It will only install the application not the daemon. You will need to configure it [manually](https://github.com/grepmam/Lucia-Notify/wiki/Daemon-mode#configure-manually)
+ if you don't have Ansible.
 
 ### With Ansible
 
