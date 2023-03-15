@@ -48,3 +48,11 @@ systemctl --user start lucia
 cd ansible/
 ansible-playbook main.yml --tags daemon
 ```
+
+### Things to keep in mind
+
+If you have changed the configuration after an install and a run, you will need to restart the service:
+
+```bash
+systemctl --user restart lucia
+```
