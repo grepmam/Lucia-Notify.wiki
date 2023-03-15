@@ -6,7 +6,7 @@ Lucia Notify is a tool that will notify you in case a Bugzilla bug changes its s
 
 * [Home](https://github.com/grepmam/Lucia-Notify/wiki)
 * [Download and Installation](https://github.com/grepmam/Lucia-Notify/wiki/Download-and-Installation)
-* [Configure database](https://github.com/grepmam/Lucia-Notify/wiki/Configure-bugzilla-database)
+* [Configure environment](https://github.com/grepmam/Lucia-Notify/wiki/Configure-environment)
 * [Usage](https://github.com/grepmam/Lucia-Notify/wiki/Usage)
 * [Other features](https://github.com/grepmam/Lucia-Notify/wiki/Other-features)
 * [Daemon mode](https://github.com/grepmam/Lucia-Notify/wiki/Daemon-mode)
