@@ -1,18 +1,11 @@
-## Download
+## Install 
 
-```bash
-git clone https://github.com/E-ducativa/Lucia-Notify.git
-cd Lucia-Notify/
-```
-
-## Install
-
-### With Shell Script
+### With Script
 
 To install, just run:
 
 ```bash 
-./install
+curl -sSL https://raw.githubusercontent.com/grepmam/Lucia-Notify/v2.0.0/installer | bash
 ```
 
 ***Notes***: 
