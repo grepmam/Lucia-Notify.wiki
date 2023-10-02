@@ -5,7 +5,7 @@
 To install, just run:
 
 ```bash 
-curl -sSL https://raw.githubusercontent.com/grepmam/Lucia-Notify/v2.0.0/installer | bash
+bash <(curl -sSL https://raw.githubusercontent.com/grepmam/Lucia-Notify/v2.0.0/installer)
 ```
 
 ***Notes***: 
