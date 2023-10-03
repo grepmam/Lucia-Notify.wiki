@@ -1,9 +1,9 @@
-### Testing
+### Simulate command
 
-You can test how the notification looks or if it is ok:
+If you need to test what a notification would look like, you can use the **simulate** command:
 
 ```bash
-lucia --testing
+lucia simulate 144324
 ```
 
 ### Sound
@@ -11,7 +11,7 @@ lucia --testing
 If you want the notification to be heard, the --sound flag can be used:
 
 ```bash
-lucia --bugid 17111 --sound
+lucia bugs 17111 --sound
 ```
 
 ### Debug mode
@@ -19,7 +19,7 @@ lucia --bugid 17111 --sound
 In case something is wrong, you can use this mode:
 
 ```bash
-lucia --bugid 17111 --debug
+lucia bugs 17111 --debug
 ```
 
 ### False timer
@@ -27,7 +27,7 @@ lucia --bugid 17111 --debug
 Due to the expensive work of querying the database every millisecond, there is a flag to set the time between queries. By default it is 30 seconds, but if you want a custom time:
 
 ```bash
-lucia --bugid 19011 --time 20
+lucia bugs 19011 --time 20
 ```
 
 ***Note**: The minimum time per query is 10 seconds.*
@@ -37,7 +37,7 @@ lucia --bugid 19011 --time 20
 If you want Lucia to notify you by voice:
 
 ```bash
-lucia --user lbellucci --voice
+lucia user lbellucci --voice
 ```
 
 ### Change language
@@ -45,10 +45,18 @@ lucia --user lbellucci --voice
 If you want another language:
 
 ```bash
-lucia --user lbelucci --lang es
+lucia user lbelucci --lang es
 ```
 
 Language availables:
 
 * es (spanish)
 * en (english - default)
+
+### No greeting
+
+If you want Lucia not to greet you, you can use:
+
+```bash
+lucia user lbelucci --no-greeting
+```
