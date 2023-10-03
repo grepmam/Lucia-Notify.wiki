@@ -16,7 +16,7 @@ In case the above directory does not exist, create it:
 mkdir --parents $HOME/.config/systemd/user/
 ```
 
-Modify the user in the templates. They will find it as "**\<user\>**":
+Add the path of the corresponding script where it was installed on the line "**ExecStart=**" :
 
 ```bash
 systemctl --user edit --full x_start
@@ -35,24 +35,10 @@ systemctl --user enable x_start
 systemctl --user enable lucia
 ```
 
-We start the services;
+We start the service:
 
 ```bash
-systemctl --user start x_start
 systemctl --user start lucia
 ```
 
-### Configure with Ansible
-
-```bash
-cd ansible/
-ansible-playbook main.yml --tags daemon
-```
-
-### Things to keep in mind
-
-If you have changed the configuration after an install and a run, you will need to restart the service:
-
-```bash
-systemctl --user restart lucia
-```
+In this case there is no need to start x_start because session X is already running.
