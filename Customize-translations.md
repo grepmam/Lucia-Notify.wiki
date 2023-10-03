@@ -15,12 +15,3 @@ to
     "en": "Hello world! This is notification test."
 },
 ```
-
-There are some raw messages that it is recommended not to modify, unless you know what you are doing:
-
-```json
-"TEXT_GREETING_NOTIFY_HEADER": {
-    "es": "Bienvenido %s! Soy la hermana Lucía.",
-    "en": "Welcome %s! I'm sister Lucia."
-},
-```
