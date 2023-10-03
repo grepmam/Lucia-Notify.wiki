@@ -7,7 +7,7 @@ Some desktop environments already have one so they cannot be replaced. However, 
 To install it on Debian-based systems, all you need to do is:
 
 ```bash
-sudo apt install -y notification-daemon
+sudo apt-get install -y notification-daemon
 ```
 
 ### Make sure the notification manager is associated with a service
