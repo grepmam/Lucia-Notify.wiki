@@ -32,6 +32,18 @@ lucia bugs 19011 --time 20
 
 ***Note**: The minimum time per query is 10 seconds.*
 
+### Notification timer
+
+You can now customize the notification expiration time:
+
+```bash
+lucia bugs 19011 --notify-timeout 45
+```
+
+**Notes**:
+* _The minimum time is 10 seconds._
+* _In some environments, their configurations may be prioritized more than those of third-party applications, therefore, this option may not work correctly._
+
 ### Voice Notification 
 
 If you want Lucia to notify you by voice:
