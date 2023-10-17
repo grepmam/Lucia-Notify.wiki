@@ -30,7 +30,7 @@ Exec=/usr/lib/notification-daemon/notification-daemon
 
 As we mentioned in [Other features](https://github.com/grepmam/Lucia-Notify/wiki/Other-features#notification-timer), depending on the desktop environment you have, the "--notify-timeout" option may not work. However, we can show you an example of how to fix it in Mint21 with Cinnamon:
 
-![imagen](https://github.com/grepmam/Lucia-Notify/assets/53095207/1dd2d2a2-45cd-4c2e-878c-06142d782968)
+![imagen](https://github.com/grepmam/Lucia-Notify/assets/53095207/6d722cfc-257f-4dd7-b8fe-25fa6c534cbb)
 
 
 ### References
