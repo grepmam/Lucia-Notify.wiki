@@ -26,6 +26,13 @@ Exec=/usr/lib/notification-daemon/notification-daemon
 ```
 *Note: this will depend on the path of your notification manager, in my case I'll use notification-daemon.*
 
+### Very short notification time
+
+As we mentioned in [Other features](https://github.com/grepmam/Lucia-Notify/wiki/Other-features#notification-timer), depending on the desktop environment you have, the "--notify-timeout" option may not work. However, we can show you an example of how to fix it in Mint21 with Cinnamon:
+
+![imagen](https://github.com/grepmam/Lucia-Notify/assets/53095207/1dd2d2a2-45cd-4c2e-878c-06142d782968)
+
+
 ### References
 
 https://wiki.archlinux.org/title/Desktop_notifications
