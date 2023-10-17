@@ -42,7 +42,7 @@ lucia bugs 19011 --notify-timeout 45
 
 **Notes**:
 * _The minimum time is 10 seconds._
-* _In some environments, their configurations may be prioritized more than those of third-party applications, therefore, this option may not work correctly._
+* _In some environments, their configurations may be prioritized more than those of third-party applications, therefore, this option may not work correctly. In case of problems, [click here](https://github.com/grepmam/Lucia-Notify/wiki/Troubleshooting#very-short-notification-time)._
 
 ### Voice Notification 
 
