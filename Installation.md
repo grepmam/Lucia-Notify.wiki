@@ -5,7 +5,7 @@
 You're lucky there's a script that does the job for you, otherwise it would be quite heavy or maybe not as heavy. To install, just run:
 
 ```bash 
-bash <(curl -sSL https://raw.githubusercontent.com/grepmam/Lucia-Notify/v2.0.0/installer)
+bash <(curl -sSL https://raw.githubusercontent.com/grepmam/Lucia-Notify/main/installer)
 ```
 
 **_Note_**: _The script contains the possibility of configuring Lucia and will also give you the possibility of creating SystemD services to run it every time the computer starts_.
