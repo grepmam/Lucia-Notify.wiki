@@ -5,7 +5,7 @@ If you need to test what a notification would look like, you can use the **simul
 ```bash
 lucia simulate 144324
 ```
-The time it will take to appear is that of a real notification. If you want to change the time, see this [section](https://github.com/grepmam/Lucia-Notify/wiki/Other-features#false-timer).
+The time it will take for the notification to appear is that of a real notification. If you want to change the time, see this [section](https://github.com/grepmam/Lucia-Notify/wiki/Other-features#false-timer).
 
 ### Sound
 
