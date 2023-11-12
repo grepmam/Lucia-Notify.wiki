@@ -15,3 +15,5 @@ DATABASE_PASS=
 ```
 
 If you want to run it as a daemon, you will have to configure the entire file.
+
+***Note: You must enter the data from your Bugzilla DB***
