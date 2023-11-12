@@ -19,7 +19,6 @@ mkdir --parents $HOME/.config/systemd/user/
 Add the path of the corresponding script where it was installed on the line "**ExecStart=**" :
 
 ```bash
-systemctl --user edit --full x_start
 systemctl --user edit --full lucia
 ```
 
@@ -31,7 +30,6 @@ systemctl --user daemon-reload
 We enable them to run after boot:
 
 ```bash
-systemctl --user enable x_start
 systemctl --user enable lucia
 ```
 
@@ -40,5 +38,3 @@ We start the service:
 ```bash
 systemctl --user start lucia
 ```
-
-In this case there is no need to start x_start because session X is already running.
